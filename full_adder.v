@@ -31,7 +31,7 @@ module full_adder (
 
     assign cout = cout0 | cout1;
 
-endmo
+endmodule
 
 
 
